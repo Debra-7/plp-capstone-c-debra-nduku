@@ -43,4 +43,4 @@ Live dashboard: https://datastudio.google.com/s/nLEv88EITqQ
 See [data/README.md](data/README.md) for source, terms and the ethics statement.
 
 ## Author
-[DEBRA NDUKU] | [ndukudebrah07@gmail.com] | [www.linkedin.com/in/debra-nduku-371a29278]
+DEBRA NDUKU | ndukudebrah07@gmail.com | www.linkedin.com/in/debra-nduku-371a29278
